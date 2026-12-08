@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">NetPulse</string>
+    <string name="vpn_service_name">NetPulse DNS Inspector</string>
+    <string name="alert_channel_name">Security &amp; Network Alerts</string>
+    <string name="alert_channel_desc">Alerts for newly discovered devices, exposed ports, DNS anomalies, and network shifts.</string>
+    <string name="authorized_use_notice">Authorized Network Use Only: Scan and assess only networks you own or have explicit permission to audit.</string>
+</resources>

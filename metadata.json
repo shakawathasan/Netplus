@@ -1,0 +1,6 @@
+{
+  "name": "NetPulse",
+  "description": "Rootless Android network monitor, device discovery, TCP port & service scanner, live traffic/DNS analyzer, and defensive security assessor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
